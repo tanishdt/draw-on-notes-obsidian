@@ -1,0 +1,25 @@
+{
+  "name": "draw-on-notes",
+  "version": "0.1.0",
+  "description": "",
+  "directories": {
+    "test": "test",
+    "test:browser": "esbuild test/harness.ts --bundle --alias:obsidian=./test/obsidian-mock.js --outfile=test/.harness.js && node test/e2e.js"
+  },
+  "scripts": {
+    "build": "tsc && esbuild src/main.ts --bundle --format=cjs --target=es2020 --external:obsidian --external:@codemirror/view --external:@codemirror/state --outfile=main.js",
+    "test": "esbuild test/unit.ts --bundle --platform=node --outfile=test/.unit.js && node test/.unit.js",
+    "test:browser": "esbuild test/harness.ts --bundle --alias:obsidian=./test/obsidian-mock.js --outfile=test/.harness.js && node test/e2e.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "@codemirror/state": "^6.7.6",
+    "@codemirror/view": "^6.43.13",
+    "@types/node": "^26.6.11",
+    "esbuild": "^0.28.2",
+    "obsidian": "^1.16.0",
+    "typescript": "^7.0.2"
+  }
+}

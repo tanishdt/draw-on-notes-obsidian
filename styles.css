@@ -1,0 +1,40 @@
+/* Highlights */
+.im-mark.im-yellow { background-color: rgba(245,196,0,.35); }
+::highlight(im-yellow) { background-color: rgba(245,196,0,.35); }
+.im-mark.im-green { background-color: rgba(63,185,80,.35); }
+::highlight(im-green) { background-color: rgba(63,185,80,.35); }
+.im-mark.im-blue { background-color: rgba(56,139,253,.35); }
+::highlight(im-blue) { background-color: rgba(56,139,253,.35); }
+.im-mark.im-pink { background-color: rgba(247,120,186,.35); }
+::highlight(im-pink) { background-color: rgba(247,120,186,.35); }
+.im-mark.im-red { background-color: rgba(248,81,73,.35); }
+::highlight(im-red) { background-color: rgba(248,81,73,.35); }
+.im-has-comment { border-bottom: 2px dotted var(--text-muted); }
+::highlight(im-comment) { text-decoration: underline dotted; }
+
+/* Drawing */
+.markdown-preview-view.im-scroller { position: relative; }
+.im-ink { position: absolute; top: 0; left: 0; width: 100%; overflow: hidden; pointer-events: none; z-index: 5; }
+.im-ink path { fill: none; stroke-linecap: round; stroke-linejoin: round; }
+.im-ink path.im-marker { opacity: .35; }
+.im-ink.im-active { pointer-events: all; touch-action: none; cursor: crosshair; user-select: none; }
+
+.im-toolbar, .im-popup { display: flex; align-items: center; gap: 4px; padding: 6px; border-radius: 10px;
+  background: var(--background-secondary); border: 1px solid var(--background-modifier-border); box-shadow: var(--shadow-s); }
+.im-toolbar { position: absolute; bottom: 16px; left: 50%; transform: translateX(-50%); z-index: 20;
+  flex-wrap: wrap; justify-content: center; width: max-content; max-width: calc(100% - 16px); }
+.is-mobile .im-toolbar { bottom: 64px; }
+.im-toolbar input[type="range"] { width: 70px; }
+.im-toolbar button.is-on:not(.im-dot) { background: var(--interactive-accent); color: var(--text-on-accent); }
+.im-popup { position: fixed; z-index: var(--layer-popover); }
+button.im-dot { width: 22px; height: 22px; min-width: 22px; padding: 0; border-radius: 50%;
+  background: var(--im-dot) !important; border: 2px solid transparent; }
+button.im-dot.is-on { border-color: var(--text-normal); }
+
+/* Panel */
+.im-actions { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 8px; }
+.im-card { border-left: 4px solid var(--im-dot); background: var(--background-secondary); border-radius: 6px; padding: 8px; margin-bottom: 8px; }
+.im-quote { cursor: pointer; font-size: var(--font-ui-small); margin-bottom: 6px; white-space: pre-wrap; }
+.im-card textarea { width: 100%; resize: vertical; }
+.im-row { display: flex; align-items: center; gap: 6px; margin-top: 4px; }
+.im-row .im-delete { margin-left: auto; }

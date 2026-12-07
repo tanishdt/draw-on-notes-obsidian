@@ -1,0 +1,10 @@
+{
+  "id": "draw-on-notes",
+  "name": "Draw on Notes",
+  "version": "0.1.0",
+  "minAppVersion": "1.5.0",
+  "description": "Highlight, comment and draw on Markdown notes without changing the note text.",
+  "author": "Tanish Vijayvargiya",
+  "authorUrl": "https://tanish.digital",
+  "isDesktopOnly": false
+}
