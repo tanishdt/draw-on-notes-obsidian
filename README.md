@@ -2,7 +2,8 @@
 
 Highlight, comment and draw on Markdown notes. Your note files are never modified.
 
-![Draw on Notes in Obsidian](docs/screenshot.png)
+<img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/80d82284-761d-4b5a-a14b-bfc57741e6c1" />
+
 
 ## Install
 
