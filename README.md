@@ -3,7 +3,7 @@
 Highlight, comment and draw on Markdown notes. Your note files are never modified.
 
 ## Install
-1. Get `main.js`, `manifest.json` and `styles.css` from the latest release (or build them, see below)
+1. Get `main.js`, `manifest.json` and `styles.css` by building the plugin (see Develop below)
    and put them in `<your vault>/.obsidian/plugins/draw-on-notes/`.
 2. In Obsidian: Settings > Community plugins > reload the list > enable **Draw on Notes**.
 
