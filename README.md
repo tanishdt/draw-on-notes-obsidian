@@ -2,10 +2,23 @@
 
 Highlight, comment and draw on Markdown notes. Your note files are never modified.
 
+![Draw on Notes in Obsidian](docs/screenshot.png)
+
 ## Install
-1. Get `main.js`, `manifest.json` and `styles.css` by building the plugin (see Develop below)
-   and put them in `<your vault>/.obsidian/plugins/draw-on-notes/`.
-2. In Obsidian: Settings > Community plugins > reload the list > enable **Draw on Notes**.
+
+### BRAT (recommended)
+BRAT installs the plugin straight from this repository and keeps it updated.
+
+1. In Obsidian, open **Settings > Community plugins > Browse**, then install and enable **BRAT**.
+2. Run the command `BRAT: Add a beta plugin for testing`.
+3. Paste `https://github.com/tanishdt/draw-on-notes-obsidian`, pick the latest version if asked, and add it.
+4. Check that **Draw on Notes** is enabled under **Settings > Community plugins**.
+
+### Manual
+1. Download `main.js`, `manifest.json` and `styles.css` from the
+   [latest release](https://github.com/tanishdt/draw-on-notes-obsidian/releases/latest).
+2. Put them in `<your vault>/.obsidian/plugins/draw-on-notes/`.
+3. In Obsidian: Settings > Community plugins > reload the list > enable **Draw on Notes**.
 
 ## Use
 - **Highlight:** select text (editing or reading view) and pick a colour in the pop-up.
