@@ -52,3 +52,7 @@ When updating, replace only `main.js`, `manifest.json` and `styles.css`.
 ## Author
 
 Tanish Vijayvargiya, [tanish.digital](https://tanish.digital)
+
+## Usage guide
+
+[Annotate Markdown notes](https://tools.tanish.digital/blog/obsidian/draw-on-notes-obsidian/annotate-markdown-notes/). Shows how to highlight and draw over an existing Markdown note without changing it.
