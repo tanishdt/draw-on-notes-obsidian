@@ -5,6 +5,8 @@ Highlight, comment and draw on Markdown notes. Your note files are never modifie
 <img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/80d82284-761d-4b5a-a14b-bfc57741e6c1" />
 
 
+Use this plugin to annotate an existing Markdown note. For a separate drawing notebook with page templates and PDF markup, use [Draw Notes](https://github.com/tanishdt/draw-notes-obsidian#readme).
+
 ## Install
 
 ### BRAT (recommended)
